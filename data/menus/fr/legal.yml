@@ -10,7 +10,7 @@ items:
   descendants_targets: []
   path: "/pages/plan-du-site"
   file: content/fr/pages/plan-du-site/_index.html
-- title: Accessibilité
+- title: accessibilité
   slug: accessibilite
   target: "/accessibilite/"
   kind: page
